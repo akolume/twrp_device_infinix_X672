@@ -1,0 +1,7 @@
+# Build outputs
+out/
+*.log
+
+# Built images (prebuilt/dtb.img is tracked explicitly)
+*.img
+!prebuilt/dtb.img

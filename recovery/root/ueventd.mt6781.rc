@@ -1,0 +1,2 @@
+# Make HW RNG readable by group system.
+/dev/hw_random            0440   root       system
